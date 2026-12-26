@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Personal Training in Nairobi | Threshold Fitness</title>
-  <meta name="description" content="One-to-one personal training in Nairobi that works around your schedule: strength, endurance, mobility and weight loss. First session KES 1,800 with a health assessment." />
+  <meta name="description" content="One-to-one personal training in Nairobi that works around your schedule: strength, endurance, mobility and weight loss. Remote coaching launching soon." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://thresholdfitness.co.ke/" />
   <meta name="author" content="Threshold Fitness" />
@@ -17,7 +17,7 @@
   <meta property="og:site_name" content="Threshold Fitness" />
   <meta property="og:locale" content="en_KE" />
   <meta property="og:title" content="Personal Training in Nairobi | Threshold Fitness" />
-  <meta property="og:description" content="Real 1-on-1 coaching in Nairobi. Weight loss, general fitness, kickboxing, flexibility & mobility — a personalised plan and a real coach in your corner." />
+  <meta property="og:description" content="Personal training in Nairobi. Coaching wherever you are, launching soon." />
   <meta property="og:image" content="https://thresholdfitness.co.ke/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -25,7 +25,7 @@
   <meta property="og:url" content="https://thresholdfitness.co.ke/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Personal Training in Nairobi | Threshold Fitness" />
-  <meta name="twitter:description" content="Real 1-on-1 coaching in Nairobi. A personalised plan and a real coach in your corner." />
+  <meta name="twitter:description" content="Personal training in Nairobi. Coaching wherever you are, launching soon." />
   <meta name="twitter:image" content="https://thresholdfitness.co.ke/og-image.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -367,6 +367,14 @@
     .platform-section { padding: var(--section-top-padding) 32px var(--section-bottom-padding); max-width: 1100px; margin: 0 auto; }
     .platform-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(251,187,55,0.5); padding: 7px 14px; border-radius: 999px; margin-bottom: 22px; }
     .platform-lead { font-size: 1.12rem; font-weight: 300; color: var(--text); max-width: 740px; line-height: 1.75; margin-bottom: 44px; }
+    .hero-remote { margin: 0 0 18px; font-weight: 700; font-size: 1.05rem; }
+    .hero-remote a { color: var(--gold); text-decoration: none; }
+    .signup input[type=email] { width: 100%; box-sizing: border-box; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--mid); color: var(--white); font: inherit; margin-bottom: 14px; }
+    .signup label.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.82rem; color: var(--muted); margin-bottom: 18px; }
+    .signup-privacy { font-size: 0.82rem; color: var(--muted); margin: -8px 0 18px; }
+    .signup-privacy a { color: var(--green-bright); }
+    #launch-thanks { color: var(--green-bright); font-weight: 600; }
+    .platform-list { margin: 0 0 32px; padding-left: 20px; max-width: 680px; line-height: 1.9; color: var(--text); }
     .platform-lead strong { color: var(--white); font-weight: 600; }
 
     .notify { background: var(--dark); border: 1px solid var(--border); border-radius: 18px; padding: 38px 32px; max-width: 680px; text-align: left; }
@@ -686,7 +694,7 @@
         "name": "Do you offer online or remote coaching?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Remote coaching is not currently available for direct booking. Message us on WhatsApp to register your interest; current services are in-person personal training in Nairobi."
+          "text": "Remote coaching is launching soon. Leave your email or message us on WhatsApp to hear when it opens. Today we offer in-person personal training in Nairobi."
         }
       },
       {
@@ -771,6 +779,7 @@
     <div class="hero-content">
       <span class="hero-eyebrow">Fitness Coaching · Nairobi, Kenya</span>
       <h1 class="hero-headline">PERSONAL TRAINING<br/>IN <em>NAIROBI.</em></h1>
+      <p class="hero-remote"><a href="#platform">Coaching wherever you are, launching soon ↓</a></p>
       <p class="hero-sub">Personal training that works around your day. One-to-one coaching that pushes you to reach your goals.</p>
       <div class="about-scope">
         <span class="scope-chip">Strength</span>
@@ -799,6 +808,7 @@
   </section>
 
   <nav class="section-nav" aria-label="Page sections">
+    <a href="#platform">Remote Coaching</a>
     <a href="#coach">Coach</a>
     <a href="#offer">Services</a>
     <a href="#how">How It Works</a>
@@ -865,6 +875,54 @@
         <p class="offer-body">Build a structured routine around your experience, available equipment, and training goals.</p>
       </div>
     </div>
+  </section>
+
+  <!-- ============================= REMOTE COACHING — LAUNCHING SOON ============================= -->
+  <section class="platform-section" id="platform">
+    <span class="platform-badge">Launching soon</span>
+    <p class="section-label">Remote coaching</p>
+    <h2 class="section-title">COACHING THAT GOES <em>WHERE YOU GO.</em></h2>
+    <p class="platform-lead">Our remote coaching app is <strong>launching soon</strong>. Here is what it is being built to give you:</p>
+    <ul class="platform-list">
+      <li>A plan built for you by your coach: exercises, sets, reps and rest</li>
+      <li>Guided workouts that take you through each round, with rest timers</li>
+      <li>Demo videos showing how to do the movements</li>
+      <li>Logging for your weights, reps and effort, so your coach can adjust your plan</li>
+      <li>Training on your own days</li>
+    </ul>
+    <div class="notify">
+      <h3>BE FIRST ON BOARD</h3>
+      <p>Leave your email and we will onboard you at launch.</p>
+      <!-- Launch list sign-ups go to Formspree. If action is empty, visitors see the WhatsApp button instead. -->
+      <form class="signup" id="launch-signup" action="https://formspree.io/f/xaejadra" method="POST" hidden>
+        <input type="hidden" name="_subject" value="Remote coaching launch list" />
+        <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required />
+        <label class="consent"><input type="checkbox" name="consent" required /> I agree that Threshold Fitness may email me about the remote coaching launch. I can ask to be removed at any time. My email is collected through Formspree, our form service.</label>
+        <p class="signup-privacy">Read our <a href="privacy.html">privacy notice</a>.</p>
+        <button type="submit" class="btn-primary">Notify me at launch</button>
+      </form>
+      <p class="signup-thanks" id="launch-thanks" role="status" tabindex="-1" hidden>Thank you, you're on the list. We'll email you when remote coaching launches.</p>
+      <a id="launch-whatsapp" href="https://wa.me/254184657659?text=Hi%20Threshold%20Fitness!%20Please%20let%20me%20know%20when%20remote%20coaching%20launches." class="btn-primary" target="_blank" rel="noopener">Get launch updates on WhatsApp</a>
+    </div>
+    <script>
+      (function () {
+        var f = document.getElementById('launch-signup');
+        if (!f.getAttribute('action')) return;
+        f.hidden = false; document.getElementById('launch-whatsapp').style.display = 'none';
+        if (!window.fetch) return;
+        f.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var b = f.querySelector('button'); b.disabled = true;
+          fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+            .then(function (r) {
+              if (!r.ok) throw new Error(r.status);
+              var t = document.getElementById('launch-thanks');
+              f.hidden = true; t.hidden = false; t.focus();
+            })
+            .catch(function () { f.submit(); }); /* fall back to Formspree's own page */
+        });
+      })();
+    </script>
   </section>
 
   <!-- ============================= WHAT'S INCLUDED ============================= -->
@@ -1025,7 +1083,7 @@
   <section class="section" id="about">
     <p class="section-label">Who we are</p>
     <h2 class="section-title">A FITNESS COMPANY,<br/>BUILT IN <em>NAIROBI.</em></h2>
-    <p class="about-lead"><strong>Threshold Fitness Limited</strong> is a registered Nairobi fitness company currently delivering in-person coaching through founder and coach Rama. A wider specialist-coach network across East Africa is a future goal; those services are not currently bookable.</p>
+    <p class="about-lead"><strong>Threshold Fitness Limited</strong> is a registered Nairobi fitness company currently delivering in-person coaching through founder and coach Rama. Remote coaching, for clients wherever they are, is launching soon. A wider specialist-coach network across East Africa is a future goal; those services are not currently bookable.</p>
     <p class="about-tagline">Redefining Capabilities.</p>
     <div class="mv-grid">
       <div class="mv-card">
@@ -1039,22 +1097,9 @@
     </div>
     <div class="about-scope">
       <span class="scope-chip"><span>Now:</span> Nairobi, Kenya</span>
+      <span class="scope-chip"><span>Launching soon:</span> Remote coaching, anywhere</span>
       <span class="scope-chip"><span>Next:</span> Tanzania &amp; Uganda</span>
       <span class="scope-chip"><span>Then:</span> Across East Africa</span>
-    </div>
-  </section>
-
-  <!-- ============================= PLATFORM — COMING SOON (coach network) ============================= -->
-  <section class="platform-section" id="platform">
-    <span class="platform-badge">Growing soon</span>
-    <p class="section-label">What's next for Threshold Fitness</p>
-    <h2 class="section-title">BUILDING FOR THE <em>FUTURE.</em></h2>
-    <p class="platform-lead">Our current bookable service is <strong>in-person personal training in Nairobi</strong>. Remote coaching is not currently available for direct booking.</p>
-
-    <div class="notify">
-      <h3>BE FIRST TO KNOW</h3>
-      <p>Want to hear when remote coaching becomes available? Message us on WhatsApp to register your interest.</p>
-      <a href="https://wa.me/254184657659?text=Hi%20Threshold%20Fitness!%20Please%20let%20me%20know%20when%20remote%20coaching%20is%20available." class="btn-primary" target="_blank" rel="noopener">Ask about launch updates on WhatsApp</a>
     </div>
   </section>
 
@@ -1098,7 +1143,7 @@
         </div>
         <div class="faq-item">
           <h3 class="faq-question">Do you offer online or remote coaching?</h3>
-          <p class="faq-answer">Remote coaching is not currently available for direct booking. Message us on WhatsApp to register your interest; current services are in-person personal training in Nairobi.</p>
+          <p class="faq-answer">Remote coaching is launching soon. Leave your email or message us on WhatsApp to hear when it opens. Today we offer in-person personal training in Nairobi.</p>
         </div>
         <div class="faq-item">
           <h3 class="faq-question">Can I train if I have an injury or health condition?</h3>
@@ -1159,6 +1204,7 @@
       </a>
       <a href="tel:+254184657659" class="footer-social">Call +254 184 657 659</a>
       <a href="mailto:ramadhan@thresholdfitness.co.ke" class="footer-social">Email Threshold Fitness</a>
+      <a href="privacy.html" class="footer-social">Privacy notice</a>
       <p class="footer-text">Redefining Capabilities · Nairobi, Kenya · thresholdfitness.co.ke</p>
       <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top: 8px; font-size: 0.72rem;">
         <a href="personal-training-nairobi.html" style="color: var(--green-bright); text-decoration: none;">Personal Training</a>
