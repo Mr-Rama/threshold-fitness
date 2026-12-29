@@ -320,6 +320,11 @@
       .coach-card-text { padding: 34px 24px 8px; }
     }
 
+    .coach-head { display: flex; align-items: center; gap: 24px; }
+    .coach-head .section-title { margin-bottom: 0; }
+    .coach-avatar { width: 140px; height: 140px; flex: none; border-radius: 50%; display: block; }
+    @media (max-width: 700px) { .coach-head { gap: 16px; } .coach-avatar { width: 88px; height: 88px; } }
+
     /* ── ABOUT THE COMPANY ── */
     .about-lead { font-size: 1.15rem; font-weight: 300; color: var(--text); max-width: 740px; line-height: 1.75; margin-bottom: 14px; }
     .about-lead strong { color: var(--white); font-weight: 600; }
@@ -820,12 +825,16 @@
   <!-- ============================= MEET YOUR COACH ============================= -->
   <section class="coach-section" id="coach">
     <div class="coach-inner">
-      <!-- Editorial layout: the figure floats bottom-right and the text wraps around Rama's silhouette (shape-outside). Swap TF_Coach_Cutout.webp (web-sized copy of TF_Transparent_Cutout_v2.png) to change the photo. -->
+      <!-- Coach card: small round avatar beside the heading, so the brand leads. -->
       <div class="coach-card">
         <div class="coach-card-text">
-          <p class="section-label">Meet your coach</p>
-          <h2 class="section-title">HI, I'M RAMA. 👋</h2>
-          <img class="coach-card-photo" src="TF_Coach_Cutout.webp" width="920" height="1062" loading="lazy" decoding="async" alt="Rama — your coach at Threshold Fitness, smiling" />
+          <div class="coach-head">
+            <img class="coach-avatar" src="TF_Coach_Avatar.webp" width="400" height="400" loading="lazy" decoding="async" alt="Rama, coach at Threshold Fitness" />
+            <div>
+              <p class="section-label">Meet your coach</p>
+              <h2 class="section-title">HI, I'M RAMA. 👋</h2>
+            </div>
+          </div>
           <div class="coach-badge">Hands-on, 1-on-1 coaching</div>
           <div class="coach-bio">
             <p>For over ten years I've helped people right here in Nairobi get stronger, fitter and more confident — and have a good time doing it. Most of my clients found me through a friend, and plenty have trained with me for years — that's the part I'm proudest of.</p>
